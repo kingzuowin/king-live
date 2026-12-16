@@ -1,0 +1,52 @@
+{
+  "lives": [
+    {
+      "name": "稳定直播·央视卫视",
+      "type": 0,
+      "url": "https://gcore.jsdelivr.net/gh/amygoTV/MyTV@master/TVLives_v2.txt",
+      "playerType": 1
+    },
+    {
+      "name": "稳定直播·央视备",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_cctv.txt",
+      "playerType": 1
+    },
+    {
+      "name": "稳定直播·卫视备",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_satellite.txt",
+      "playerType": 1
+    },
+    {
+      "name": "稳定直播·地方咪咕",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_local.txt",
+      "playerType": 1
+    },
+    {
+      "name": "稳定直播·多线路备",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/best-fan/iptv-sources@main/cn_all.m3u8",
+      "playerType": 1
+    },
+    {
+      "name": "港澳台·精选",
+      "type": 0,
+      "url": "https://iptv-zb-zy.pages.dev/output/ipv4/result.txt",
+      "playerType": 1
+    },
+    {
+      "name": "国外·官方台",
+      "type": 0,
+      "url": "https://doubo.tv/assets/m3u/official-tv.m3u",
+      "playerType": 1
+    },
+    {
+      "name": "国外·新闻",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/Free-TV/IPTV@master/playlists/playlist_zz_news_en.m3u8",
+      "playerType": 1
+    }
+  ]
+}
