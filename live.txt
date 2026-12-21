@@ -17,8 +17,8 @@ CCTV-5,http://116.237.170.51:7788/641886683
 CCTV-5+,http://120.238.84.45:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-5+,http://114.228.118.207:7788/641886773
 CCTV-5+,http://116.237.170.51:7788/641886773
-CCTV-6,http://124.165.251.82:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-6,http://120.70.60.179:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-6,http://124.165.251.82:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-6,http://112.27.5.218:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-7,http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-7,http://173.208.234.146/live/cctv7.m3u8
@@ -46,13 +46,13 @@ CCTV-14,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476900.
 CCTV-14,http://116.237.170.51:7788/624878440
 CCTV-15,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476901.m3u8
 CCTV-15,http://116.237.170.51:7788/673168223
-CCTV-15,http://183.129.255.66:8480/hls/16/index.m3u8
+CCTV-15,http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-16,http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-16,http://120.198.86.186:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-16,http://120.198.84.146:9901/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-17,http://120.238.84.45:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-17,http://173.208.212.130:8181/1080p/cctv17.m3u8
-CCTV-17,http://122.136.195.178:8085/hls/17/index.m3u8
+CCTV-17,http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-4K,http://8.134.101.151/cctvnews.php?id=cctv4k
 CCTV-4K,http://104.152.209.49:8181/720p/cctv4k.m3u8
 CCTV-8K,http://104.152.209.49:8181/720p/cctv8k.m3u8
@@ -443,6 +443,6 @@ Stingray Naturescape,https://lotus.stingray.com/manifest/naturescape-a003-montre
 广州综合,http://r.jdshipin.com/iR6Gq
 广州综合,http://r.jdshipin.com/snhya
 南国都市,http://r.jdshipin.com/nWaZO
-南国都市,http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
+南国都市,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
 咪咕视频4K,http://r.jdshipin.com/ln4xk
 咪咕视频4K-2,http://r.jdshipin.com/Lqdwf
