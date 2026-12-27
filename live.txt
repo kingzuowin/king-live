@@ -7,7 +7,7 @@ CCTV-2,http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1
 CCTV-2,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 CCTV-3,http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-3,http://113.90.154.189:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-3,http://45.192.97.170:8880/play/1647.m3u8
+CCTV-3,http://124.90.45.52:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-4,http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-4,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 CCTV-4,http://120.238.94.82:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -152,8 +152,8 @@ CCTV-16 HD,http://74.91.26.218:82/live/cctv16hd.m3u8
 山西卫视,http://hbhyjq.ufyct.com:1088/hls/56/index.m3u8
 山西卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708874.m3u8
 河北卫视,http://120.238.84.45:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
-河北卫视,http://120.196.235.42:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视,http://120.238.94.82:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&authid=0
+河北卫视,http://120.196.235.42:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
 海南卫视,http://120.76.248.139/live/bfgd/4200000473.m3u8
 内蒙古卫视,http://112.27.5.218:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
 内蒙古卫视,http://183.62.8.58:50085/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -326,7 +326,7 @@ PTS 3,http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
 SET News（地区限制）,http://seb.sason.top/sc/sllive_fhd.m3u8
 SJTV,http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 TTV (Taiwan),http://162.19.247.76:22222/live/taishi/index.m3u8
-TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
+TTV News,https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
 TVBS News（地区限制）,http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 Videoland Drama,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama
 Videoland Max TV,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule
