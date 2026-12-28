@@ -7,7 +7,7 @@ CCTV-2,http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1
 CCTV-2,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 CCTV-3,http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-3,http://113.90.154.189:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-3,http://124.90.45.52:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-3,http://74.91.26.218:82/live/cctv3hd.m3u8
 CCTV-4,http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-4,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 CCTV-4,http://120.238.94.82:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -33,8 +33,8 @@ CCTV-10,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-H
 CCTV-10,http://120.198.86.186:9901/tsfile/live/1092_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-10,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476896.m3u8
 CCTV-11,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
-CCTV-11,http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-11,http://45.192.97.170:8880/play/98358.m3u8
+CCTV-11,http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-12,http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-12,http://183.129.255.66:8480/hls/13/index.m3u8
 CCTV-12,http://183.62.8.58:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -97,9 +97,9 @@ CCTV-16 HD,http://74.91.26.218:82/live/cctv16hd.m3u8
 江苏卫视,http://8.138.7.223/tv/jsws4k.php
 江苏卫视,http://120.238.84.45:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
 江苏卫视,http://120.196.235.42:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
-东方卫视,http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0
-东方卫视,http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
+东方卫视,http://45.192.97.170:8880/play/10115.m3u8
 东方卫视,http://107.150.60.122/live/dfws4k.m3u8
+东方卫视,http://38.75.136.137:98/gslb/dsdqbv/dfws4k.m3u8?auth=test20251009
 北京卫视,http://120.198.84.146:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
 北京卫视,http://36.110.54.118:866/hls/14/index.m3u8
@@ -152,8 +152,8 @@ CCTV-16 HD,http://74.91.26.218:82/live/cctv16hd.m3u8
 山西卫视,http://hbhyjq.ufyct.com:1088/hls/56/index.m3u8
 山西卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708874.m3u8
 河北卫视,http://120.238.84.45:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
-河北卫视,http://120.238.94.82:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视,http://120.196.235.42:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
+河北卫视,http://120.238.94.82:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&authid=0
 海南卫视,http://120.76.248.139/live/bfgd/4200000473.m3u8
 内蒙古卫视,http://112.27.5.218:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
 内蒙古卫视,http://183.62.8.58:50085/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -217,6 +217,9 @@ CCTV-16 HD,http://74.91.26.218:82/live/cctv16hd.m3u8
 TVB星河,http://112.92.129.96:9898/hls/122/index.m3u8
 TVB星河,http://120.238.94.82:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 TVB星河,http://r.jdshipin.com/sXuuD
+TVBPEARL,http://112.92.129.96:9898/hls/110/index.m3u8
+TVBPEARL,http://120.238.84.45:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+TVBPEARL,http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0
 TVB无线新闻,http://r.jdshipin.com/CkuBd
 TVB无线新闻,http://php.jdshipin.com:8880/smt.php?id=inews_twn
 TVB无线星河,http://php.jdshipin.com:8880/smt.php?id=Xinhe
@@ -305,8 +308,6 @@ Hakka TV,https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 CGNTV Chinese,https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 Good 2,https://live.streamingfast.net/osmflivech2.m3u8
 大愛電視 DaAi TV,https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
-AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts
-Cinemax Asia Taiwan,http://125.227.210.55:1001/VideoInput/play.ts
 CTi Entertainment,http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 CTi Variety,http://23.237.10.66:16372
 CTS News（地区限制）,http://seb.sason.top/sc/hsxw_fhd.m3u8
@@ -320,7 +321,6 @@ EBC News,http://seb.sason.top/sc/dsxw_fhd.m3u8
 EBC Variety,http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro
 FTV (Taiwan),http://seb.sason.top/ptv/ftv.php?id=ms
 FTV One,http://seb.sason.top/ptv/ftv.php?id=dy
-HBO Asia Taiwan,http://125.227.210.55:1003/VideoInput/play.ts
 Indigenous TV,http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 PTS 3,http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
 SET News（地区限制）,http://seb.sason.top/sc/sllive_fhd.m3u8
@@ -336,22 +336,44 @@ Videoland Sports,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 影视轮播,#genre#
 CHC动作电影,http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 CHC动作电影,http://120.238.94.82:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
+CHC家庭影院,http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8
 CHC家庭影院,http://192.151.150.154/live/chcjt.m3u8
+CHC影迷电影,http://139.155.176.95:1905/952383261
+怀旧剧场,http://120.76.248.139/live/bfgd/4200000224.m3u8
+怀旧剧场,http://183.11.239.36:808/hls/92/index.m3u8
 怀旧剧场,http://192.151.150.154/live/hjjc.m3u8
-怀旧剧场,http://107.150.60.122/live/hjjc.m3u8
-怀旧剧场,http://111.61.236.247:9081/hls/67/index.m3u8
+第一剧场,http://221.7.49.226:50085/tsfile/live/0018_4.m3u8?key=txiptv&playlive=1&authid=0
 第一剧场,http://120.198.84.146:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
 都市剧场,http://192.151.150.154/live/dsjchd.m3u8
+风云剧场,http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0
+兵器科技,http://120.238.84.45:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0
 兵器科技,http://192.151.150.154/live/gfjs.m3u8
+女性时尚,http://120.76.248.139/live/bfgd/4200000176.m3u8
+女性时尚,http://183.11.239.36:808/hls/12/index.m3u8
+风云音乐,http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0
 风云音乐,http://192.151.150.154/live/fyyy.m3u8
 风云音乐,http://173.208.212.130:8181/1080p/fyyy.m3u8
-风云音乐,http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0
+老故事,http://183.11.239.36:808/hls/26/index.m3u8
+老故事,http://110.53.235.13:10085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+发现之旅,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_FAXIANZL/G_FAXIANZL.m3u8
+世界地理,http://120.238.84.45:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
 世界地理,http://173.208.212.130:8181/1080p/sjdl.m3u8
 世界地理,http://192.151.150.154/live/sjdl.m3u8
-世界地理,http://111.61.236.247:9081/hls/62/index.m3u8
+湖南电影,http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+湖南电影,http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv
+湖南电视剧,http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv
+湖南经视,http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv
+湖南经视,http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+湖南都市,http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+湖南都市,http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv
+湖南娱乐,http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv
+金鹰纪实,http://183.11.239.36:808/hls/171/index.m3u8
+梨园,http://dassby.qqff.top:99/live/%E6%A2%A8%E5%9B%AD/index.m3u8
 
 体育,#genre#
-广东体育,http://116.77.33.98:44330/tsfile/live/1004_1.m3u8?key=txiptv&playlive=0&authid=0
+广东体育,http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+广东体育,http://120.238.94.82:9901/tsfile/live/1012_1.m3u8?key=txiptv
+央视台球,http://183.11.239.36:808/hls/73/index.m3u8
 劲爆体育,http://112.92.129.96:9898/hls/139/index.m3u8
 劲爆体育,http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 劲爆体育,http://107.150.60.122/live/jbtyhd.m3u8
@@ -360,12 +382,12 @@ CHC家庭影院,http://192.151.150.154/live/chcjt.m3u8
 金鹰卡通,http://112.99.193.34:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
 金鹰卡通,http://120.198.86.186:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
 金鹰卡通,http://120.198.95.220:9901/tsfile/live/1033_1.m3u8?key=txiptv
-卡酷少儿,http://120.198.86.186:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
+卡酷少儿,http://112.27.5.218:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 卡酷少儿,http://112.27.5.218:9901/tsfile/live/faacts/1035_1.m3u8?key=txiptv&playlive=1&authid=0
 卡酷少儿,http://107.150.60.122/live/btvkk.m3u8
 嘉佳卡通,http://112.92.129.96:9898/hls/12/index.m3u8
+嘉佳卡通,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIAJIA/G_JIAJIA.m3u8
 嘉佳卡通,http://120.196.235.42:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
-嘉佳卡通,http://120.238.94.82:9901/tsfile/live/1097_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江少儿,https://ali-xwl.cztv.com/live/channel081080Pnew.m3u8
 浙江少儿,https://ali-xwl.cztv.com/live/channel08720Pnew.m3u8
 浙江少儿,http://ali-xwl.cztv.com/live/channel08720Plxw.m3u8
